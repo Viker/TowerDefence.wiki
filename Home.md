@@ -1,15 +1,10 @@
-Welcome to the TowerDefence wiki!
 
+There are currently three collectors available:
 
-[**HOME**](Home) > [**SNOWPLOW SETUP GUIDE**](Setting-up-Snowplow)
+| **Collector**                                  | **Description**                                     | **Status**       |
+|:-----------------------------------------------|:----------------------------------------------------|:-----------------|
+| [Cloudfront Collector][cloudfront-collector]  | A simple, robust and scalable collector powered by AWS Cloudfront | Production-ready |
+| [Clojure Collector][clojure-collector]        | A Clojure-based collector that enables user tracking across domains. Powered by Amazon Elastic Beanstalk | Production-ready |
+| [Scala Stream Collector][scala-stream-collector]        | A Scala-based collector that enables user tracking across domains. Powered by Amazon Kinesis | Production-ready |
 
-![architecture][conceptual-architecture]
-
-Setting up Snowplow is a six step process:
-
-1. [Setup a Snowplow Collector](#step1)
-2. [Setup a Snowplow Tracker](#step2a) and/or [Setup a Third-Party Webhook](#step2b)
-3. [Setup Enrich](#step3)
-4. [Setup alternative data stores (e.g. Redshift, PostgreSQL)](#step4)
-5. [Data modeling in Redshift](#step5)
-6. [Analyze your data!](#step6)
+### Do you want to track data from mobile apps, application servers and/or 3rd party webhooks?v
